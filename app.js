@@ -3,71 +3,73 @@ const songs = [
   {
     title: "Jugular Jugular",
     artist: "Lawrence Oyor ft Gaise Baba",
-    src: "assets/songs/Lawrence_Oyor_-_Jugular_Jugular_CeeNaija.com_.mp3",
+    src: "http://kngdomboiz.com/wp-content/uploads/2025/09/Lawrence_Oyor_-_Jugular_Jugular_ft_Greatman_Takit_.mp3",
     cover: "assets/cover/jugular.jpeg",
     duration: 0
   },
   {
-    title: "No turning Back",
-    artist: "Gaise Baba ft Lawrence Oyor",
-    src: "assets/songs/no turning back.crdownload",
-    cover: "assets/cover/download (2).jpeg",
+    title: "Ekondo",
+    artist: "Dunsin Oyekan",
+    src: "http://kngdomboiz.com/wp-content/uploads/2025/08/Dunsin_Oyekan_-_Ekondo.mp3",
+    cover: "assets/cover/ekondo.jpeg",
     duration: 0
   },
   {
     title: "Judah",
     artist: "Dunsin Oyekan",
-    src: "assets/songs/Dunsin_Oyekan_-_Judah_CeeNaija.com_.mp3",
+    src: "http://kngdomboiz.com/wp-content/uploads/2025/01/Dunsin_Oyekan_-_Judah.mp3",
     cover: "assets/cover/download (3).jpeg",
-    duration: 0
   },
   {
-    title: "Omo Baba",
-    artist: "SOP",
-    src: "assets/songs/Spirit_Of_Prophecy_-_Omo_Baba_Lemi_Se_Gospelhome.com.ng.mp3",
-    cover: "assets/cover/download (4).jpeg",
+    title: "Grace",
+    artist: "Daniel Ojo",
+    src: "http://www.kngdomboiz.com/wp-content/uploads/2025/07/Daniel_Ojo_-_Grace.mp3",
+    cover: "assets/cover/grace.jpg",
     duration: 0
   },
   {
     title: "Alignment Chant",
     artist: "Lawrence Oyor",
-    src: "assets/songs/Lawrence-Oyor-Alignment-Chant-EP-(CeeNaija.com).mp3",
+    src: "http://kngdomboiz.com/wp-content/uploads/2025/02/LAWRENCE_OYOR_-_Alignment_Chant.mp3",
     cover: "assets/cover/download (8).jpeg",
     duration: 0
   },
   {
-    title: "Praise the Lord",
-    artist: "Elevation Worship",
-    src: "assets/songs/Elevation-Worship-Praise-audio.mp3",
-    cover: "assets/cover/download (7).jpeg",
+    title: "I am your own",
+    artist: "GUC",
+    src: "http://www.kngdomboiz.com/wp-content/uploads/2025/07/GUC_-_I_Am_Your_Own.mp3",
+    cover: "assets/cover/i-am-your-own-guc1773116137394002353.jpeg",
     duration: 0
   },
   {
-    title: "Isi Gini",
-    artist: "Bidemi Olaoba",
-    src: "assets/songs/mi o gbo pa.mp3",
-    cover: "assets/cover/images (2).jpeg",
+    title: "Desire",
+    artist: "Kaestrings",
+    src: "http://www.kngdomboiz.com/wp-content/uploads/2025/07/Kaestrings_-_Desire.mp3",
+    cover: "assets/cover/kaestrings-releases-desire7289819937352604371-1024x1024.jpg",
     duration: 0
   },
+
+  
+
   {
     title: "We will  be Many",
     artist: "Sound of Salem",
-    src: "assets/songs/Sound-Of-Salem-We-Will-Be-Many-feat-Lawrence-Oyor-Moses-Akoh-(Vistanaij.com).mp3",
+    src: "http://kngdomboiz.com/wp-content/uploads/2025/02/Sound_Of_Salem_ft_Lawrence_Oyor_Moses_Akoh_-_We_Will_Be_Many.mp3",
     cover: "assets/cover/download (6).jpeg",
     duration: 0
   },
   {
-    title: "Dance Anyhow",
-    artist: "Judikay",
-    src: "assets/songs/Judikay - Dance Anyhow (Audio Only).mp3",
-    cover: "assets/cover/images (1).jpeg",
+    title: "Everyday",
+    artist: "Moses Bliss ft Victor Thompson",
+    src: "http://www.kngdomboiz.com/wp-content/uploads/2025/06/Moses_Bliss_ft_Victor_Thompson_-_Everyday.mp3",
+    cover: "assets/cover/moses-bliss-x-victor-thompson-everyday6371340014263419397-1024x935.jpg",
     duration: 0
   },
   {
-    title: "Agalio",
-    artist: "Pasror Emmanuel Iren",
-    src: "assets/songs/agalio.mp3",
-    cover: "assets/cover/download (5).jpeg",
+    title: "Glorify Your Name",
+    artist: "Victoria Orenze",
+    src: "http://www.kngdomboiz.com/wp-content/uploads/2025/07/Victoria_Orenze_-_Glorify_Your_Name.mp3",
+    cover: "assets/cover/grace.jpg",
     duration: 0
   }
 ];
